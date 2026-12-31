@@ -22,7 +22,7 @@ On Windows PowerShell run `.\datavault.exe` instead.
 
 ## Command reference
 
-Commands and keywords (`WHERE`, `SET`, `AND`) are case-insensitive. Field names and values are case-sensitive. Use double quotes around values containing spaces, e.g. `name="Asha Rao"`.
+Commands and keywords (`WHERE`, `SET`, `AND`) are case-insensitive. Field names and values are case-sensitive. Use double quotes around values containing spaces, e.g. `name="Yogesh"`.
 
 | Command | Description |
 |---|---|
@@ -80,9 +80,9 @@ A plain text file, one line per item:
 ```
 #DATAVAULT 1
 #COLUMNS name;age;city;team
-name=Asha;age=21;city=Hyderabad
-name=Ravi;age=26;city=Pune;team=A
-name=Asha Rao;age=30
+name=Yogesh;age=18;city=Hyderabad
+name=Lakshmi;age=21;city=Pune;team=A
+name=Yogesh;age=22
 ```
 
 - Line 1 is a version header. Other lines starting with `#` are metadata.
