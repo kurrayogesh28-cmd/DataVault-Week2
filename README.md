@@ -1,8 +1,6 @@
 # DataVault
 
-A tiny in-memory database engine for the command line, written in C++17.
-
-**Status:** Week 2 of 4 — filtering, updating, deleting, and saving to disk.
+A tiny in-memory database engine for the command line, written in C++
 
 ## Build & Run
 
@@ -45,9 +43,9 @@ datavault> INSERT name=Meera age=21 city=Pune
 OK: inserted 1 record (2 total).
 datavault> SELECT WHERE age=21 AND city=Pune
 +-------+-----+------+
-| name  | age | city |
+| name  | age | city     |
 +-------+-----+------+
-| Meera | 21  | Pune |
+| Yogesh | 18 | Hyderabad |
 +-------+-----+------+
 1 record(s)
 datavault> UPDATE WHERE name=Meera SET age=22 team=A
@@ -101,9 +99,4 @@ name=Asha Rao;age=30
 bash run_tests.sh
 ```
 
-This compiles the program and checks the Week 1 commands (`INSERT`, `SELECT ALL`, `HELP`, errors, `QUIT`) plus the Week 2 commands and save/restart behavior. It prints PASS or FAIL for each check.
 
-## Roadmap
-
-- **Week 3:** hash index and timing comparison
-- **Week 4:** multiple tables, automated tests, final demo
